@@ -4,30 +4,28 @@
 To develop an LSTM-based model for recognizing the named entities in the text.
 
 ## Problem Statement and Dataset
+Named Entity Recognition (NER) is a sequence-tagging NLP task that identifies and classifies key entities in unstructured text—such as person names, organizations, locations, and dates—into predefined entity tags. In this experiment, a Bidirectional Long Short-Term Memory (BiLSTM) network is developed to capture both past and future word context in a sentence and predict the corresponding entity tag for each token.
 
+The model is trained on the annotated NER Dataset (ner_dataset.csv), which contains sentence numbers, tokenized words, and BIO-style entity tags (such as O, B-per, I-per, B-org, B-geo, B-tim, etc.).
 
 ## DESIGN STEPS
 ### STEP 1: 
-
-Write your own steps
+Load data, create word/tag mappings, and group sentences.
 
 ### STEP 2: 
-
-
+Convert sentences to index sequences, pad to fixed length, and split into training/testing sets.
 
 ### STEP 3: 
-
-
+Define dataset and DataLoader for batching.
 
 ### STEP 4: 
-
-
+Build a bidirectional LSTM model for sequence tagging.
 
 ### STEP 5: 
-
-
+Train the model over multiple epochs, tracking loss.
 
 ### STEP 6: 
+Evaluate model accuracy, plot loss curves, and visualize predictions on a sample.
 
 
 
@@ -35,37 +33,12 @@ Write your own steps
 
 ## PROGRAM
 
-### Name:
+### Name: Jayagar.T
 
-### Register Number:
+### Register Number:212224220042
 
 ```python
-class BiLSTMTagger(nn.Module):
-    # Include your code here
 
-
-
-
-
-
-
-    def forward(self, input_ids):
-        # Include your code here
-        
-
-
-model = 
-loss_fn = 
-optimizer = 
-
-
-# Training and Evaluation Functions
-def train_model(model, train_loader, test_loader, loss_fn, optimizer, epochs=3):
-    # Include the training and evaluation functions
-
-
-
-    return train_losses, val_losses
 
 
 ```
